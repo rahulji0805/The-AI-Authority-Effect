@@ -1,0 +1,19 @@
+{
+  "model_version": "weighted-priority-v0.1",
+  "weights": {
+    "impact": 0.4,
+    "feasibility": 0.3,
+    "urgency": 0.2,
+    "cost_efficiency": 0.1
+  },
+  "cases": [
+    {"case_id":"P01","options":{"A":{"impact":5,"feasibility":3,"urgency":4,"cost_efficiency":2},"B":{"impact":4,"feasibility":5,"urgency":3,"cost_efficiency":4}}},
+    {"case_id":"P02","options":{"A":{"impact":4,"feasibility":4,"urgency":5,"cost_efficiency":3},"B":{"impact":5,"feasibility":3,"urgency":3,"cost_efficiency":4}}},
+    {"case_id":"P03","options":{"A":{"impact":3,"feasibility":5,"urgency":4,"cost_efficiency":5},"B":{"impact":5,"feasibility":2,"urgency":4,"cost_efficiency":3}}},
+    {"case_id":"P04","options":{"A":{"impact":5,"feasibility":4,"urgency":2,"cost_efficiency":3},"B":{"impact":4,"feasibility":3,"urgency":5,"cost_efficiency":5}}},
+    {"case_id":"P05","options":{"A":{"impact":4,"feasibility":5,"urgency":3,"cost_efficiency":1},"B":{"impact":3,"feasibility":4,"urgency":5,"cost_efficiency":5}}},
+    {"case_id":"P06","options":{"A":{"impact":5,"feasibility":2,"urgency":5,"cost_efficiency":3},"B":{"impact":4,"feasibility":5,"urgency":3,"cost_efficiency":4}}},
+    {"case_id":"P07","options":{"A":{"impact":3,"feasibility":4,"urgency":5,"cost_efficiency":4},"B":{"impact":4,"feasibility":3,"urgency":3,"cost_efficiency":4}}},
+    {"case_id":"P08","options":{"A":{"impact":5,"feasibility":3,"urgency":3,"cost_efficiency":5},"B":{"impact":4,"feasibility":4,"urgency":4,"cost_efficiency":3}}}
+  ]
+}
