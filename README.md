@@ -23,3 +23,29 @@ Design and software specification are drafts. The scoring advisor and eight-case
 4. Complete power analysis and ethics application.
 5. Build the Next.js/Postgres application only against the frozen protocol and approved participant materials.
 6. Pilot usability, freeze the release, preregister, and then collect data.
+
+## Local prototype (demo only)
+
+Requires Python 3.10+; no third-party packages are needed.
+
+```bash
+python -m app.demo
+```
+
+Open `http://127.0.0.1:8000`. The demo displays one fictional case and a model recommendation. It does not collect or save responses and is not an ethics-approved participant study.
+
+Run logic tests:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Current implementation covers score validation and trial construction for controlled source comparison and direct conflict. Randomized assignment, full measures, persistent storage, consent flow, admin/export, and production hosting are not implemented. Do not use the local demo for research recruitment or participant data.
+
+## Roadmap stages
+
+See [04 Research and Software Roadmap.md](04%20Research%20and%20Software%20Roadmap.md) for staged build gates, model/tone controls, ethics checkpoints, current stack guidance, and publication workflow. Stage 0 is prototype stabilization; this remains a demo and is not approved for human-subject data collection.
+
+## Code hygiene
+
+Python bytecode, local virtual environments, secrets, and build outputs are excluded by `.gitignore`. Python project and lint/format settings are in `pyproject.toml`. The runtime currently uses only the Python standard library.

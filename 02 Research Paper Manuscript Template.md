@@ -92,3 +92,7 @@ C. Measures and scoring guide
 D. Model specification and version information  
 E. Data dictionary  
 F. Preregistration and analysis code
+
+## Software implementation and validation (prototype note)
+
+A local Python prototype implements a deterministic weighted scoring advisor and trial-construction logic for (a) a controlled AI-versus-manager source-label comparison and (b) direct manager–AI disagreement. The browser demo is non-persistent and explicitly labeled as a demonstration. Six unit tests passed for score validation, case uniqueness, and trial-condition constraints. These checks are software verification only; they do not establish construct validity, model validity in an operational domain, or participant outcomes. No human-subject data have been collected. Full research software, ethics-approved participant workflow, randomization, secure storage, and analysis remain to be implemented.
